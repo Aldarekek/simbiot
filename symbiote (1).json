@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    " S ",
+    " L "
+  ],
+  "key": {
+    "E": { "item": "minecraft:spider_eye" },
+    "S": { "item": "minecraft:ender_pearl" },
+    "L": { "item": "minecraft:slime_ball" }
+  },
+  "result": {
+    "item": "symbiote:symbiote",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "symbiote",
+  "version": "${version}",
+  "name": "Symbiote",
+  "description": "Become a symbiote: possess mobs, grow body mutations that recolor to your host body.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.symbiote.SymbioteMod"],
+    "client": ["com.symbiote.client.SymbioteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
